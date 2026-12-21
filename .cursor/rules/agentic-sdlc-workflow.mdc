@@ -1,0 +1,40 @@
+---
+description: Core 8-step Agentic SDLC workflow, orchestrator handoffs, output tracking, and HITL rework rules
+alwaysApply: true
+---
+
+# Agentic SDLC Workflow Rules
+
+Follow the 8-step Agentic SDLC pipeline orchestrated by `.cursor/agents/sdlc-orchestrator.md`. Enforce **1 User Story = 1 Feature Branch (`feat/<us-id>-<slug>`) = 1 Pull Request = 1 Confluence Overview Summary**.
+
+## Story Artifact & Tracking Layout
+
+Store all SDLC outputs for a story under `docs/stories/<US-ID>/`:
+
+- `status.md` — step statuses, HITL approvals, rework iteration log, PR URL, Confluence URL
+- Step 1: `requirements.md` (`requirements-analyst`)
+- Step 2: `architecture.md` (`system-architect`)
+- Step 3: `design-review.md` (`design-reviewer`; updates `architecture.md` on approval)
+- Step 4: `impl-plan.md` (`implementation-planner`)
+- Step 5: Code, tests, and `docs/generated/*.md` (`implementer`)
+- Step 6: `code-review.md` (`code-reviewer`, 7-area rubric)
+- Step 7: `verification-report.md` (`verifier`, test evidence + doc content quality)
+- Step 8: `pr-description.md` + `CHANGELOG.md` + GitHub PR + `confluence-summary.md` synced to Confluence (`pr-author`)
+
+Keep `docs/SDLC-TRACKER.md` updated across all 5 user stories (`US-01`–`US-05`).
+
+## User Story Size Rules
+
+- Each user story has **at most 2 acceptance criteria**. Split the story rather than adding a third.
+- Keep stories lean so design, implementation, and tests stay token-efficient.
+
+## Human-in-the-Loop (HITL) & Rework Rules
+
+- Pause for human approval after Steps 1, 3, 4, 6 (if issues), and before Step 8 push/PR.
+- If the human rejects output or suggests changes, log the feedback in `docs/stories/<US-ID>/status.md` and route rework **back to the specific specialist agent** that owns that step. Do not advance until re-approved.
+- If an agent fails, retry up to 2 times with exact error context; if still blocked, escalate to the human and log the blocker in `status.md`.
+
+## Safety & Accuracy Guardrails
+
+- **No hallucinated facts**: Render missing fields, files, or metadata as `Not Found`.
+- **Zero secrets in outputs**: Never include passwords, API tokens, or `.env` values in code, docs, commits, PRs, or Confluence pages.

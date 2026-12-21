@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "confluence": {
+      "url": "https://your-confluence-mcp-endpoint-or-use-command",
+      "headers": {
+        "Authorization": "Bearer ${CONFLUENCE_API_TOKEN}"
+      }
+    }
+  }
+}

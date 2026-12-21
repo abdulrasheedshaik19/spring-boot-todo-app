@@ -1,0 +1,25 @@
+# Cursor local runtime & secrets (never commit live MCP tokens or hook logs)
+.cursor/mcp.json
+.cursor/hooks/audit.log
+
+# Local environment files
+.env
+.env.*
+
+# Maven / Java build outputs
+spring-boot-todo-app/target/
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# IDE & OS metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+Thumbs.db
