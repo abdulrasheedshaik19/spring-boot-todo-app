@@ -1,0 +1,14 @@
+---
+description: Spring Boot and Java 17 coding standards for spring-boot-todo-app
+globs: spring-boot-todo-app/**/*
+alwaysApply: false
+---
+
+# Spring Boot & Java Standards
+
+- Target Java 17 and Spring Boot 2.6.x compatibility (`spring-boot-todo-app/pom.xml`).
+- Validate all external inputs and handle missing files, empty directories, and null/absent values gracefully (never call `Optional.get()` without checking).
+- Keep controllers thin; place business logic and doc-extraction logic in dedicated service/utility classes.
+- Never hardcode credentials, tokens, or datasource passwords in source or test files.
+- Write JUnit 5 tests covering both the happy path and edge cases (`Not Found`, missing fields, empty inputs, malformed files).
+- Avoid duplicated logic (DRY): extract shared parsing, formatting, and redaction helpers.

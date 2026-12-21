@@ -1,0 +1,13 @@
+---
+description: Automated Documentation Sync output standards for generated and story docs
+globs: docs/**/*
+alwaysApply: false
+---
+
+# Documentation Sync Standards
+
+- Use clean, Confluence-compatible Markdown (standard headings, tables, fenced code blocks, and Mermaid diagrams).
+- Every generated document must include a metadata header: source path, generator/story ID, and `Not Found` for any unavailable field.
+- Redact sensitive keys (`password`, `secret`, `token`, `apiKey`, `credential`, `authorization`) as `[REDACTED]`.
+- Keep sections deterministic so re-running sync on unchanged code produces zero diff.
+- Do not fabricate endpoints, entity fields, dependencies, or test results.
