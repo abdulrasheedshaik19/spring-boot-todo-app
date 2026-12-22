@@ -10,7 +10,7 @@ disable-model-invocation: true
 
 1. Confirm current branch is `feat/<us-id>-<slug>` (never `main`) and Step 7 verification passed.
 2. Add an entry to `CHANGELOG.md` under `## [Unreleased]`.
-3. Write `docs/stories/<US-ID>/pr-description.md` with **all 5 mandatory sections**:
+3. Write `docs/stories/<US-ID>/pr-description.md` with **all 5 mandatory sections**. Only list files that belong to the story (its source code, tests, `docs/generated/`, `docs/stories/<US-ID>/`, and its `CHANGELOG.md` entry). Do not list or describe `.cursor/` pipeline files (agents, commands, rules, skills, hooks) or other setup files:
 
 ```markdown
 ## Summary

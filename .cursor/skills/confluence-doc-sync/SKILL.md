@@ -33,7 +33,7 @@ disable-model-invocation: true
 <2-3 sentences on what was built and why.>
 
 ## Key Changes
-- <concise bulleted highlights of code & generated docs>
+- <concise bulleted highlights of the story's code & generated docs only; do not mention `.cursor/` pipeline files>
 
 ## Verification & Test Summary
 - **Tests**: <X passed, 0 failed>
@@ -48,6 +48,9 @@ disable-model-invocation: true
 ```
 
 2. Confirm zero secrets/tokens appear in `confluence-summary.md`.
-3. Create or update the page `<US-ID>: <Story Title> — Delivery Overview` in the target Confluence space via Confluence MCP.
+3. Create or update the page `<US-ID>: <Story Title> — Delivery Overview` via Confluence MCP:
+   - Space key: `springboot`
+   - Parent page ID: `6389936` (the `spring-boot-todo-app` space homepage)
+   - One child page per user story. Reuse the existing page if it already exists.
 4. Record the Confluence page URL in `docs/stories/<US-ID>/status.md` and `docs/SDLC-TRACKER.md`.
 5. If Confluence MCP is unavailable, keep `confluence-summary.md` committed locally and mark `Confluence Sync: Pending (MCP unavailable)` in `status.md`.
