@@ -6,7 +6,7 @@
 | Source Path | `spring-boot-todo-app/src/main/java` |
 | Repository | `spring-boot-todo-app` |
 | Branch | `feat/us-01-api-model-doc-sync` |
-| Pull Request | `Not Found` |
+| Pull Request | [#2](https://github.com/abdulrasheedshaik19/spring-boot-todo-app/pull/2) |
 | Confluence Space Key | `springboot` |
 | Confluence Parent Page ID | `6389936` |
 | Status | Ready for Review |
@@ -25,7 +25,6 @@ Delivered `US-01` by building a zero-dependency Java 17 AST-based documentation 
 - **Doc Quality Audit**: PASS — endpoints and entity fields match live source, secrets and absolute paths excluded, `Not Found` edge cases verified, and repeat runs produce identical SHA-256 (`DA2D77E84E33982A4579C9315463B2335985A6F5C568E976E93E1EFE342A0D8D`).
 
 ## Known Limitations
-- **Pull Request URL**: `Not Found` (pending PR creation after Step 8 approval).
 - **Out of Scope**: DTO/repository/service docs, OpenAPI/Swagger generation, inherited/composed mapping annotations, and live Spring context reflection.
 - **Non-blocking Review Findings**: Overloaded handlers with non-literal paths can collapse into one row; dotted sensitive names (e.g., `api.key`) are not redacted; skipped-file warnings omit the exception/line detail.
 - **Test Environment**: Verified on JDK 21 with Lombok 1.18.36 override (JDK 17 not installed locally); the no-compiler (JRE) branch is verified by code review only.

@@ -3,8 +3,8 @@
 - **Story Title**: Automated API Endpoint & Domain Model Doc Sync
 - **Source**: `docs/user-stories/US-01-api-and-model-doc-sync.md`
 - **Branch**: `feat/us-01-api-model-doc-sync`
-- **Pull Request**: Pending
-- **Confluence Overview Page**: Pending (space key: `springboot`, parent page ID: `6389936`)
+- **Pull Request**: [#2](https://github.com/abdulrasheedshaik19/spring-boot-todo-app/pull/2)
+- **Confluence Overview Page**: [US-01 Delivery Overview](https://epam-team-iww3jyyl.atlassian.net/wiki/spaces/springboot/pages/6848513) (space key: `springboot`, parent page ID: `6389936`)
 
 ## Step-by-Step Pipeline Status
 
