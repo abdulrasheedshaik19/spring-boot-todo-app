@@ -4,7 +4,7 @@ Tracks all 5 lean Automated Documentation Sync user stories, their dedicated fea
 
 | Story ID | Title | Branch | Current Step | HITL Status | PR Link | Confluence Overview |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `US-01` | Automated API Endpoint & Domain Model Doc Sync | `feat/us-01-api-model-doc-sync` | Not Started | Pending | — | — |
+| `US-01` | Automated API Endpoint & Domain Model Doc Sync | `feat/us-01-api-model-doc-sync` | Step 8: PR & Confluence | Approved (Awaiting PR) | — | — |
 | `US-02` | Automated Maven Dependency & Security Inventory Sync | `feat/us-02-dependency-doc-sync` | Not Started | Pending | — | — |
 | `US-03` | Automated Runtime Config Doc Sync (Secret Redaction) | `feat/us-03-config-doc-sync` | Not Started | Pending | — | — |
 | `US-04` | Automated Architecture & Component Diagram Sync | `feat/us-04-arch-diagram-sync` | Not Started | Pending | — | — |
