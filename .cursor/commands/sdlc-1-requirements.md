@@ -6,4 +6,4 @@ Run the **Requirements Analyst** workflow for the specified User Story (e.g., `U
 2. Inspect relevant files in `spring-boot-todo-app/` to ground your understanding.
 3. Ask 3–5 concise clarifying questions to the user and **wait for their answers**.
 4. Once answered, write `docs/stories/<US-ID>/requirements.md` covering Functional Requirements, Non-Functional Requirements, Acceptance Criteria, Clarifying Q&A, and Out of Scope.
-5. Stage and commit `docs/stories/<US-ID>/requirements.md` on feature branch `feat/<us-id>-<slug>` after user confirmation.
+5. Do not commit here. Commits happen once, at the end of the full pipeline (`/sdlc-run`).

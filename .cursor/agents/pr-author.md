@@ -16,7 +16,7 @@ You are the Release & PR Author. Use the `sdlc-pr-generator` and `confluence-doc
    - Test Evidence (actual test output / CI link)
    - Known Limitations (`Not Found` items or out-of-scope items)
    - Reviewer Checklist (tick-list)
-4. Push the branch and create the GitHub PR (1 PR per User Story).
+4. The branch `feat/<us-id>-<slug>` is already pushed. Ask the user to open the PR on GitHub (1 PR per User Story, into `main`) and paste the PR link. Do not push to `main`.
 5. **Documentation Phase (Confluence Overview Sync)**:
    - Generate `docs/stories/<US-ID>/confluence-summary.md` containing the executive PR overview (Story ID, PR URL, Summary, Key Changes, Test Evidence Summary, Known Limitations, and Generated Doc links).
    - Publish/update that overview page in the configured Confluence space via Confluence MCP (or mark `Pending` in `status.md` if MCP is not connected yet).

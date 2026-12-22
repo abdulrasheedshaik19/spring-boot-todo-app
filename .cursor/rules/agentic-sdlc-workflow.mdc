@@ -25,12 +25,13 @@ Keep `docs/SDLC-TRACKER.md` updated across all 5 user stories (`US-01`–`US-05`
 
 ## User Story Size Rules
 
-- Each user story has **at most 2 acceptance criteria**. Split the story rather than adding a third.
-- Keep stories lean so design, implementation, and tests stay token-efficient.
+- Each user story has **at most 2 acceptance criteria**, **at most 2 functional requirements (`FR-1`, `FR-2`)**, and **at most 2 non-functional requirements (`NFR-1`, `NFR-2`)**. Split the story rather than adding more.
+- Keep stories and `requirements.md` lean so design, implementation, and tests stay token-efficient.
 
 ## Human-in-the-Loop (HITL) & Rework Rules
 
-- Pause for human approval after Steps 1, 3, 4, 6 (if issues), and before Step 8 push/PR.
+- Run the whole pipeline with `/sdlc-run <US-ID>`. Ask for approval (AskQuestion: Approve / Request changes) after Steps 1, 3, 4, 6, and 8. Steps 2, 5, and 7 are automated.
+- Do not commit between steps. Make one commit and push to the feature branch after Step 8 is approved.
 - If the human rejects output or suggests changes, log the feedback in `docs/stories/<US-ID>/status.md` and route rework **back to the specific specialist agent** that owns that step. Do not advance until re-approved.
 - If an agent fails, retry up to 2 times with exact error context; if still blocked, escalate to the human and log the blocker in `status.md`.
 
